@@ -7,7 +7,7 @@ workflows:
         - 'toshimaru/auto-author-assign@v3.1.1'
     '.github/workflows/crowdin.yml':
         - 'actions/checkout@v7.0.1'
-        - 'crowdin/github-action@v3.6.0'
+        - 'crowdin/github-action@v3.6.1'
     '.github/workflows/fix-translation-issues.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-python@v7.1.0'
@@ -48,9 +48,9 @@ dependencies:
         commit: 'sha1-66e72920af32222769c386d81f89656ebcb6d6d5'
         owner_id: 4038316
         repo_id: 220418983
-    'crowdin/github-action@v3.6.0':
-        ref: 'v3.6.0'
-        commit: 'sha1-d651c77756acbe11a31d77a6fb79d8a239e1e05a'
+    'crowdin/github-action@v3.6.1':
+        ref: 'v3.6.1'
+        commit: 'sha1-c056ce8775da27bb0648edc1b2164349b2a25cc0'
         owner_id: 861398
         repo_id: 258521306
     'googleapis/release-please-action@v5.0.0':
