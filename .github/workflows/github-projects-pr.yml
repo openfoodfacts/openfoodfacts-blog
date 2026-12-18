@@ -3,9 +3,6 @@ name: Add PRs to the Marketing GitHub Project
 on:
   pull_request:
     types:
-      - opened
-  pull_request_target:
-    types:
     - assigned
     - unassigned
     - labeled
